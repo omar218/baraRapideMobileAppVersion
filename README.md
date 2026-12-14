@@ -6,6 +6,10 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 Bara Rapide est une application de mise en relation entre
 les professionnels du secteurs administratifs formel et informel de la cote d'ivoire avec les artisants .
 
+Cette application est un projet ios et android ecris en react native pour une experience utilisateur fluide et conviviale
+Developper par l'entreprise TNTECH.
+
+
 
 # Getting Started
 
