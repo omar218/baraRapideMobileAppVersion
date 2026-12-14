@@ -3,8 +3,8 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 # INTRODUCTION
 
-Bara Rapide est une application de mise en relation entre
-les professionnels du secteurs administratifs formel et informel de la cote d'ivoire avec les artisants .
+Bara Rapide est une application mobile android et ios  de mise en relation.
+Elle permet la mise en relation entre les professionnels du secteur administratif ivoirien et les artisants .
 
 Cette application est un projet ios et android ecris en react native pour une experience utilisateur fluide et conviviale
 Developper par l'entreprise TNTECH.
