@@ -1,5 +1,12 @@
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
+
+# INTRODUCTION
+
+Bara Rapide est une application de mise en relation entre
+les professionnels du secteurs administratifs formel et informel de la cote d'ivoire avec les artisants .
+
+
 # Getting Started
 
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
